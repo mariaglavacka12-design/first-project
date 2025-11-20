@@ -1,0 +1,125 @@
+h1 {
+    background-color: blueviolet;
+    text-transform: uppercase;
+    text-align: center;
+    color: rgb(97, 5, 94);
+}
+
+img {
+    width: 500px;
+    margin: 20px;
+    border:10px solid pink;
+}
+
+.hobby {
+    border-bottom: 10px dotted red;
+    border-top-left-radius: 350px 100px;
+    border-top: 10px dotted palegreen ;
+    border-top-right-radius: 350px 100px;
+    border-right-color: rgb(243, 83, 9);
+
+}
+.first-hobby{
+    border-top-left-radius: 350px 100px;
+    border-top-right-radius: 350px 100px;
+    border-bottom: 10px dotted rgb(0, 238, 255);
+
+}
+.support{
+    border-bottom: 15px dotted plum;
+    border-top-right-radius: 350px 100px;
+    border-bottom-left-radius: 350px 100px;
+}
+.rose{
+    border-bottom: 10px dotted brown;
+    border-top-left-radius: 200px;
+    border-top-right-radius: 200px;
+    border-bottom-left-radius: 200px;
+    border-bottom-right-radius: 200px;
+    border-top: 10px dotted purple;
+}
+body{
+    background-color: rgb(133, 219, 191);
+}
+h2{
+    color: rgb(243, 56, 15);
+}
+ul{
+    color: blueviolet;
+}
+.underline{
+    text-decoration: underline ;
+}
+
+ul{
+    color: rgb(122, 29, 29);
+}
+.advantages{
+    color: rgb(19, 148, 7);
+    list-style: circle;
+}
+
+a{
+    color: darkorchid;
+    text-decoration: none;
+    font-style: italic;
+}
+span{
+    color: brown;
+    font-weight: bold;
+
+}
+.border-text {
+    border-top: 4px solid blue;
+    border-right: 5px dashed pink;
+    border-left: 5px dotted red;
+    border-bottom: 4px double rgb(122, 29, 29) ;
+}
+.mini-image {
+     width: 200px;
+    border: 4px solid green;
+   vertical-align: middle;
+}
+.last-li {
+    color:crimson;
+    background-color:blueviolet;
+}
+ol {
+    list-style-position: inside;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
